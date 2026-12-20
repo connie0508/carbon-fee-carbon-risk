@@ -1,4 +1,4 @@
-# carbon-free-carbon-risk
+# carbon-fee-carbon-risk
 # 碳費衝擊下之企業信用風險與銀行授信壓力測試：兼論 ESG 構面分歧之異質性
 
 前瞻金融研究競賽 分析結果重現資料包。正文所有表圖都用 Stata 產生，只需要 Stata 12 以上的內建指令，不需要另外安裝 `reghdfe` 等套件。
